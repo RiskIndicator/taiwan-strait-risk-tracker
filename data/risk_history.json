@@ -773,5 +773,10 @@
   "date": "2026-12-31",
   "Clash before 2027": 0.0025,
   "Invasion by Jun 2027": 0.0925
+ },
+ {
+  "date": "2027-01-01",
+  "Clash before 2027": 0.004,
+  "Invasion by Jun 2027": 0.073
  }
 ]
