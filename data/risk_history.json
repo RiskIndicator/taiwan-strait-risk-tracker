@@ -778,5 +778,10 @@
   "date": "2027-01-01",
   "Clash before 2027": 0.004,
   "Invasion by Jun 2027": 0.073
+ },
+ {
+  "date": "2027-01-02",
+  "Invasion by Jun 2027": 0.049,
+  "China blockades Taiwan by...?": 0.08
  }
 ]
